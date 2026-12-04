@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T08:49:54.632Z",
+  "updatedAt": "2026-12-04T17:37:45.021Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1796082716653.html",
     "https://www.pod.ddddnet.cn/blog/posts/poddai-fa-xuan-yuan-gong-chang-zhi-nan.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-1796213316747.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1796311782232.html",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1796374193648.html"
+    "https://www.pod.ddddnet.cn/blog/posts/article-1796374193648.html",
+    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1796405860934.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-03T15:29:45.046Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }

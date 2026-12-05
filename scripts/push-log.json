@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T17:39:41.560Z",
+  "updatedAt": "2026-12-05T23:41:29.472Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1796374193648.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-1796405860934.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-semi-trusted-dropshipping-opportunities-zero-inventory-no-capital-pressure-easy-global-sales.html",
     "https://www.pod.ddddnet.cn/blog/posts/cross-border-logistics-selection-tools.html",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1796492379106.html"
+    "https://www.pod.ddddnet.cn/blog/posts/article-1796492379106.html",
+    "https://www.pod.ddddnet.cn/blog/posts/article-1796514088727.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-05T17:39:41.560Z"
     }
   }
 }

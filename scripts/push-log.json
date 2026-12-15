@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T15:08:05.429Z",
+  "updatedAt": "2026-12-15T12:23:03.533Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1797051359222.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1797106866185.html",
     "https://www.pod.ddddnet.cn/blog/posts/pod-printing-delegate-shipping-precautions-for-temu-semi-trusted-sellers-practical-guide.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-semi-trusted-one-stop-dropshipping-complete-process-tutorial-1797208330885.html",
-    "https://www.pod.ddddnet.cn/blog/posts/pod-temu-1797260882604.html"
+    "https://www.pod.ddddnet.cn/blog/posts/pod-temu-1797260882604.html",
+    "https://www.pod.ddddnet.cn/blog/posts/temu-dai-fa-dian-pai-huo-dong-bao-ming.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-14T15:08:05.429Z"
     }
   }
 }

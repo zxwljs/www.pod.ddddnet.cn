@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T04:11:15.369Z",
+  "updatedAt": "2026-12-17T11:24:17.220Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/temu-dai-fa-dian-pai-huo-dong-bao-ming.html",
     "https://www.pod.ddddnet.cn/blog/posts/pod-on-demand-markets-temu-semi-managed-sellers-new-opportunities.html",
     "https://www.pod.ddddnet.cn/blog/posts/cross-border-dropshipping-product-selection-tool.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-half-fulfillment-profits-calculation.html",
-    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1797480673747.html"
+    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1797480673747.html",
+    "https://www.pod.ddddnet.cn/blog/posts/newbies-pod-teeshirt-selling-guide.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-16T06:16:11.618Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }

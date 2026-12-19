@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T09:48:06.933Z",
+  "updatedAt": "2026-12-19T15:18:01.813Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/poddafang-lunli-kongjian-fenxi-temu-bantuo-chengke-de-mimi-wuqi.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-dai-fa-di-tie-guo-chang-huo-dao-bao-yao-shi-zhan-zhi-nan.html",
     "https://www.pod.ddddnet.cn/blog/posts/podselling-fashion-versus-gadgets.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1797650860498.html",
-    "https://www.pod.ddddnet.cn/blog/posts/pod-automation-process-building-for-cross-border-business-startup.html"
+    "https://www.pod.ddddnet.cn/blog/posts/pod-automation-process-building-for-cross-border-business-startup.html",
+    "https://www.pod.ddddnet.cn/blog/posts/article-1797693476440.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-18T14:35:53.102Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }

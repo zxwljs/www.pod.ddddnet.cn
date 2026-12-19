@@ -8585,7 +8585,19 @@
         "店铺优化",
         "销售增长"
       ]
+    },
+    {
+      "slug": "temu-logistics-return-setting",
+      "title": "Temu半托管物流回传怎么设置？",
+      "description": "本文将详细讲解如何设置Temu半托管的物流回传，包括运单号的生成和操作步骤，帮助您更好地管理您的跨境业务。",
+      "category": "Temu半托管代发",
+      "date": "2026-12-19",
+      "keywords": [
+        "Temu物流回传",
+        "运单号",
+        "半托管"
+      ]
     }
   ],
-  "count": 469
+  "count": 470
 }

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T21:46:01.759Z",
+  "updatedAt": "2026-12-24T02:08:47.790Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/temu-semi-trusted-newbie-guide-full-process-practice.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1797990896213.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798013378648.html",
     "https://www.pod.ddddnet.cn/blog/posts/cross-border-logistics-platform-comparison-best-choice-for-temu-semi-trusted-selling.html",
-    "https://www.pod.ddddnet.cn/blog/posts/cross-border-logistics-supply-chain-setup.html"
+    "https://www.pod.ddddnet.cn/blog/posts/cross-border-logistics-supply-chain-setup.html",
+    "https://www.pod.ddddnet.cn/blog/posts/article-1798078115858.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,7 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-22T21:46:57.878Z"
+      "error": "fetch failed"
     }
   }
 }

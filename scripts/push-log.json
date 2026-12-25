@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-25T02:02:35.746Z",
+  "updatedAt": "2026-12-25T09:45:45.335Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1798078115858.html",
     "https://www.pod.ddddnet.cn/blog/posts/american-factory-direct-supply-order-review-process-temu-semi-trusted-seller-success-path.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-half-trusted-distribution-profit-calculation.html",
     "https://www.pod.ddddnet.cn/blog/posts/beginners-starting-cross-border-dropshipping.html",
-    "https://www.pod.ddddnet.cn/blog/posts/dai-fa-mo-shi-bao-pai-jie-miao-dig-zero-stock-no-capital-pressure-easily-golden-temu-market.html"
+    "https://www.pod.ddddnet.cn/blog/posts/dai-fa-mo-shi-bao-pai-jie-miao-dig-zero-stock-no-capital-pressure-easily-golden-temu-market.html",
+    "https://www.pod.ddddnet.cn/blog/posts/pod-dropshipping-entrepreneurship-beginners-guide.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-24T02:08:47.790Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }

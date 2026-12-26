@@ -9100,7 +9100,19 @@
         "实战",
         "指南"
       ]
+    },
+    {
+      "slug": "temu-semi-managed-pod-product-listing-sales",
+      "title": "Temu半托管上架POD货品卖货",
+      "description": "本文将详细介绍如何利用Temu半托管平台，通过上架Pod（按需生产）货品进行销售，实现零库存、一件代发和无资金压力的全球出货模式。",
+      "category": "POD货盘卖货",
+      "date": "2026-12-26",
+      "keywords": [
+        "Temu半托管",
+        "POD上架",
+        "货品卖货"
+      ]
     }
   ],
-  "count": 499
+  "count": 500
 }

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T08:14:06.149Z",
+  "updatedAt": "2026-12-26T15:27:36.675Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/pod-dropshipping-entrepreneurship-beginners-guide.html",
     "https://www.pod.ddddnet.cn/blog/posts/pod-one-piece-dispatch-traditional-stock-risks-1798217986516.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-semi-managed-distribution-regulation-compliance.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1798250299024.html",
-    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798272845485.html"
+    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798272845485.html",
+    "https://www.pod.ddddnet.cn/blog/posts/pod-water-cups-mark-cup-best-sellers-temu-semi-trusted-seller-practical-guide.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-25T09:45:45.335Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }

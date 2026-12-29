@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T20:31:25.389Z",
+  "updatedAt": "2026-12-29T03:23:07.645Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1798391656018.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1798407970308.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1798422784089.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-pod-print-on-demand-distribution-tips-temu-semi-managed-seller-guide.html",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1798489882837.html"
+    "https://www.pod.ddddnet.cn/blog/posts/article-1798489882837.html",
+    "https://www.pod.ddddnet.cn/blog/posts/temu-half-trusted-distribution-selection-tips.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-28T20:31:25.389Z"
     }
   }
 }

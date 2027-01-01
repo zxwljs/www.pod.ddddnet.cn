@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01T09:07:57.542Z",
+  "updatedAt": "2027-01-01T17:52:24.991Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1798687140164.html",
     "https://www.pod.ddddnet.cn/blog/posts/article-1798717787372.html",
     "https://www.pod.ddddnet.cn/blog/posts/temu-semi-trusted-distribution-model-regulation-and-compliance-guide.html",
     "https://www.pod.ddddnet.cn/blog/posts/2026-pod-opportunity-1798765519421.html",
-    "https://www.pod.ddddnet.cn/blog/posts/pod-agent-distribution-selection-methodology.html"
+    "https://www.pod.ddddnet.cn/blog/posts/pod-agent-distribution-selection-methodology.html",
+    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798825944072.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2027-01-01T09:07:57.542Z"
     }
   }
 }

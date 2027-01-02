@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-02T04:24:42.862Z",
+  "updatedAt": "2027-01-02T11:53:46.675Z",
   "urlCount": 7,
   "urls": [
     "https://www.pod.ddddnet.cn/blog/",
     "https://www.pod.ddddnet.cn/sitemap.xml",
-    "https://www.pod.ddddnet.cn/blog/posts/2026-pod-opportunity-1798765519421.html",
     "https://www.pod.ddddnet.cn/blog/posts/pod-agent-distribution-selection-methodology.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798825944072.html",
     "https://www.pod.ddddnet.cn/blog/posts/english-slug-pod-on-demand-printing-dropshipping-model.html",
-    "https://www.pod.ddddnet.cn/blog/posts/article-1798863881910.html"
+    "https://www.pod.ddddnet.cn/blog/posts/article-1798863881910.html",
+    "https://www.pod.ddddnet.cn/blog/posts/english-slug-1798890822399.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2027-01-01T09:07:57.542Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }
